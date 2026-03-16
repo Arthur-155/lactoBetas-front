@@ -1,0 +1,58 @@
+.container{
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.tableBetas{
+    border-collapse:collapse;
+    min-width:500px;
+    font-size:18px;
+    background:#1c1c1c;
+    color:white;
+    border-radius:8px;
+    overflow:hidden;
+}
+
+.tableBetas th,
+.tableBetas td{
+    padding:12px 20px;
+    text-align:center;
+}
+
+.tableBetas thead{
+    background:#2c2c2c;
+}
+
+.tableBetas tbody tr{
+    border-bottom:1px solid #333;
+}
+
+.tableBetas tbody tr:hover{
+    background:#2a2a2a;
+    cursor: pointer;
+}
+
+.buttons{
+    display: flex;
+    justify-content: flex-end;
+    width: 60%;
+    margin-bottom: 10px;
+}
+
+input{
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid blue;
+}
+
+.hiddenButton{
+    display: none !important;
+}
+
+.showButton{
+    display: inline-block;
+}
